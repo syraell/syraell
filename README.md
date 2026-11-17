@@ -1,10 +1,6 @@
 <h1 align="center">Hi, I'm Serena! </h1>
 
-🌱 I'm a high school student in the Bay Area. 
-
-💡 I'm currently learning **Apache** and **PyTorch**. 
-
-✉️ Reach me at **yni.serena@gmail.com**
+I'm a high school student in the Bay Area!
 
 <h3 align="left">Languages & Tools:</h3>
 <p align="left">
