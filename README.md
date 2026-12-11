@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I'm Serena! </h1>
+<h1 align="center">hi!</h1>
 
-I'm a high school student in the Bay Area!
+i'm a high school student from the sf bay area!
 
 <h3 align="left">Languages & Tools:</h3>
 <p align="left">
