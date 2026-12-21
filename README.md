@@ -1,8 +1,8 @@
-<h1 align="center">hi!</h1>
+<h1 align="center">hi, it's rena!</h1>
 
-i'm a high school student from the sf bay area!
+i'm a high school student from the sf bay area.
 
-<h3 align="left">Languages & Tools:</h3>
+<h3 align="left">languages & tools</h3>
 <p align="left">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
 <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
@@ -17,7 +17,7 @@ i'm a high school student from the sf bay area!
 <img src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original.svg" alt ="numpy" width="40" height="40"/> </a> 
 </p>
 
-<h3 align="left">Connect with me here:</h3>
+<h3 align="left">connect with me here:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/serena-ni-66664536a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="serena-ni-b281872a1" height="30" width="40" /></a>
 </p>
