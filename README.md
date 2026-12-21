@@ -1,4 +1,4 @@
-<h1 align="center">hi, it's rena!</h1>
+<h1 align="center">hi!</h1>
 
 i'm a high school student from the sf bay area.
 
