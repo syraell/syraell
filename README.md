@@ -27,7 +27,8 @@ serena
 
 languages & tools:
 html · css · js · svelte · python · c++ · java
-matlab · numpy · nlps · rag
+matlab · numpy · nlp · rag · pytorch
+adobe photoshop · figma · microsoft office
 ```
 
 </td>
