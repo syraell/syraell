@@ -1,23 +1,60 @@
-<h1 align="center">hi!</h1>
+```console
+syraell@github:~$ ./welcome.sh
+```
 
-i'm a high school student from the sf bay area.
+```
+< welcome to my github page! > 
+```
 
-<h3 align="left">languages & tools</h3>
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> 
-<img src="https://github.com/isocpp/logos/blob/master/cpp_logo.svg" alt="cpp" width="40" height="40"/> </a> 
-<br><br>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<img src="https://github.com/devicons/devicon/blob/master/icons/matlab/matlab-original.svg" alt="matplotlib" width="40" height="40"/> </a> 
-<img src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original.svg" alt ="numpy" width="40" height="40"/> </a> 
+<table border="0">
+<tr>
+<td width="35%" valign="middle" align="center">
+<img src="https://i.pinimg.com/736x/99/cf/07/99cf0714edbdbee7dd6d9ca8a0bdc895.jpg" alt="snoopy w camera" width="300" />
+<br>
+<p align="center">
+<img alt="wooper 1" src="https://i.pinimg.com/1200x/53/82/4b/53824bd859f1d5b8cd5991109a0a5789.jpg" width="25" height="20" /><img alt="wooper 2" src="https://i.pinimg.com/736x/84/9b/f6/849bf60d930d79ae4a7055d45667015f.jpg" width="25" height="20" /><img alt="wooper 3" src="https://i.pinimg.com/736x/ae/29/5a/ae295a924e67fcf4c597987093717296.jpg" width="25" height="20" /><img alt="wooper 4" src="https://i.pinimg.com/1200x/57/09/51/570951558f98f8da8c57fb40dc8a78a2.jpg" width="25" height="20" /><img alt="wooper 5" src="https://i.pinimg.com/1200x/f4/ca/6c/f4ca6c77e90da76599ac2711eefd083b.jpg" width="25" height="20" />
 </p>
+</td>
+<td width="65%" valign="middle">
 
-<h3 align="left">connect with me here:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/serena-ni-66664536a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="serena-ni-b281872a1" height="30" width="40" /></a>
-</p>
+```
+serena
+
+- hs student in sf bay area
+- interested in cybersecurity and aerospace
+- i do ctfs sometimes
+- love love love pokemon
+
+languages & tools:
+html · css · js · svelte · python · c++ · java
+matlab · numpy · nlps · rag
+```
+
+</td>
+</tr>
+</table>
+
+```console
+syraell@github:~$ sudo echo "* * * * * /usr/local/bin/catchbugs" >> /tmp/crontab$$
+```
+
+```
+[sudo] Password for syraell:
+
+CATching bugs in code...
+                              
+       \`*-.    [me]              
+        )  _`-.                 
+       .  : `. .                
+       : _   '  \               
+       ; *` _.   `*-._          
+       `-.-'          `-.       
+         ;       `       `.     
+         :.       .        \    
+         . \  .   :   .-'   .   
+         '  `+.;  ;  '      :   
+         :  '  |    ;       ;-. 
+         ; '   : :`-:     _.`* ;
+[bug] .*' /  .*' ; .*`- +'  `*' 
+      `*-*   `*-*  `*-*'
+```
