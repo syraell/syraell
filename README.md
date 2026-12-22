@@ -12,7 +12,7 @@ syraell@github:~$ ./welcome.sh
 <img src="https://i.pinimg.com/736x/99/cf/07/99cf0714edbdbee7dd6d9ca8a0bdc895.jpg" alt="snoopy w camera" width="300" />
 <br>
 <p align="center">
-<img alt="wooper 1" src="https://i.pinimg.com/1200x/53/82/4b/53824bd859f1d5b8cd5991109a0a5789.jpg" width="25" height="20" /><img alt="wooper 2" src="https://i.pinimg.com/736x/84/9b/f6/849bf60d930d79ae4a7055d45667015f.jpg" width="25" height="20" /><img alt="wooper 3" src="https://i.pinimg.com/736x/ae/29/5a/ae295a924e67fcf4c597987093717296.jpg" width="25" height="20" /><img alt="wooper 4" src="https://i.pinimg.com/1200x/57/09/51/570951558f98f8da8c57fb40dc8a78a2.jpg" width="25" height="20" /><img alt="wooper 5" src="https://i.pinimg.com/1200x/f4/ca/6c/f4ca6c77e90da76599ac2711eefd083b.jpg" width="25" height="20" />
+<img alt="wooper 1" src="imgs/wooper1.jpg" width="25" height="20" /><img alt="wooper 2" src="imgs/wooper 2.jpg" width="25" height="20" /><img alt="wooper 3" src="imgs/wooper3.jpg" width="25" height="20" /><img alt="wooper 4" src="imgs/wooper 4.jpg" width="25" height="20" /><img alt="wooper 5" src="imgs/wooper 5.jpg" width="25" height="20" />
 </p>
 </td>
 <td width="65%" valign="middle">
