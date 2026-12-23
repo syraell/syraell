@@ -9,10 +9,10 @@ syraell@github:~$ ./welcome.sh
 <table border="0">
 <tr>
 <td width="35%" valign="middle" align="center">
-<img src="https://i.pinimg.com/736x/99/cf/07/99cf0714edbdbee7dd6d9ca8a0bdc895.jpg" alt="snoopy w camera" width="300" />
-<br>
+<img src="imgs/wooper.jpg" alt="wooper :D" width="300" />
+
 <p align="center">
-<img alt="wooper 1" src="imgs/wooper1.jpg" width="25" height="20" /><img alt="wooper 2" src="imgs/wooper 2.jpg" width="25" height="20" /><img alt="wooper 3" src="imgs/wooper3.jpg" width="25" height="20" /><img alt="wooper 4" src="imgs/wooper 4.jpg" width="25" height="20" /><img alt="wooper 5" src="imgs/wooper 5.jpg" width="25" height="20" />
+<img alt="A6DFE8" src="imgs/A6DFE8.png" width="30" height="30" /><img alt="6F9AD1" src="imgs/6F9AD1.png" width="30" height="30" /><img alt="CF9FD6" src="imgs/CF9FD6.png" width="30" height="30" /><img alt="FDFDFA" src="imgs/FDFDFA.png" width="30" height="30" /><img alt="95A8C8" src="imgs/95A8C8.png" width="30" height="30" />
 </p>
 </td>
 <td width="65%" valign="middle">
