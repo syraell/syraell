@@ -10,9 +10,9 @@ syraell@github:~$ ./welcome.sh
 <tr>
 <td width="35%" valign="middle" align="center">
 <img src="imgs/wooper.jpg" alt="wooper :D" width="300" />
-<br>
+
 <p align="center">
-<img alt="A6DFE8" src="imgs/A6DFE8.png" width="30" height="30" /> <img alt="6F9AD1" src="imgs/6F9AD1.png" width="30" height="30" /> <img alt="CF9FD6" src="imgs/CF9FD6.png" width="30" height="30" /> <img alt="FDFDFA" src="imgs/FDFDFA.png" width="30" height="30" /> <img alt="95A8C8" src="imgs/95A8C8.png" width="30" height="30" />
+<img alt="A6DFE8" src="imgs/A6DFE8.png" width="30" height="30" /><img alt="6F9AD1" src="imgs/6F9AD1.png" width="30" height="30" /><img alt="CF9FD6" src="imgs/CF9FD6.png" width="30" height="30" /><img alt="FDFDFA" src="imgs/FDFDFA.png" width="30" height="30" /><img alt="95A8C8" src="imgs/95A8C8.png" width="30" height="30" />
 </p>
 </td>
 <td width="65%" valign="middle">
