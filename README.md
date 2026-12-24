@@ -18,11 +18,9 @@ syraell@github:~$ ./welcome.sh
 <td width="65%" valign="middle">
 
 ```
-serena
-
 - hs student in sf bay area
 - interested in cybersecurity and aerospace
-- i do ctfs sometimes
+- i do ctfs 🚩 sometimes
 - love love love pokemon
 
 languages & tools:
